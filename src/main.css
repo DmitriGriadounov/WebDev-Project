@@ -94,14 +94,11 @@ section h3 {
 }
 
 button {
-  background-color: #1a237e;
+  background-color: #3498db;
   color: white;
   border: none;
-  padding: 10px 15px;
-  font-size: 16px;
+  padding: 10px 20px;
   border-radius: 5px;
-  cursor: pointer;
-  transition: background-color 0.2s;
 }
 
 button:hover {
